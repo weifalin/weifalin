@@ -1,16 +1,21 @@
-## Hi there 👋
+# 阶段 12-任务6.1-购物篮业务逻辑分析
 
-<!--
-**weifalin/weifalin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**对应子任务**：任务6.1 购物篮业务逻辑分析
+**阶段类型**：知识
 
-Here are some ideas to get you started:
+## 本阶段状态
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+梳理购物车数据模型（CartItem）、CRUD 契约与边界情况。
+
+## 相对上一阶段的变化
+
+无代码改动，本阶段为业务分析，代码承接上一阶段。
+
+## 运行
+
+```bash
+cd 12-任务6.1-购物篮业务逻辑分析
+npm run dev
+```
+
+> 完整演进说明见项目根目录《模块5-6项目代码递进式拆解.md》。
